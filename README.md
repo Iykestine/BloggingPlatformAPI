@@ -1,10 +1,10 @@
 # Blogging Platform API
 
 A RESTful API for managing blog posts through basic CRUD (Create, Read, Update, and Delete) operations, with support for searching posts by title, content, or category.
-This project is based on the \[Personal Blogging Platform API](https://roadmap.sh/projects/blogging-platform-api) project idea from \[roadmap.sh](https://roadmap.sh/).
+This project is based on the (https://roadmap.sh/projects/blogging-platform-api) project idea from (https://roadmap.sh/).
 
 ## Project Overview
-Built with ASP.NET Core Web API, the application follows a \*\*Monolithic Architecture\*\* and uses the \*\*Controller-Service-Repository Pattern\*\* to separate request handling, business logic, and data access.
+Built with ASP.NET Core Web API, the application follows a **Monolithic Architecture** and uses the **Controller-Service-Repository Pattern** to separate request handling, business logic, and data access.
 
 ## Technologies Used
 - **Programming Language:** [C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
@@ -27,20 +27,11 @@ Built with ASP.NET Core Web API, the application follows a \*\*Monolithic Archit
 
 ## API Endpoints
 
-# | Method | Endpoint | Description |
-
-# |---|---|---|
-
-# | POST | `/api/BloggingPlatform/blogPosts` | Create a blog post |
-
-# | PUT | `/api/BloggingPlatform/{blogPostId}` | Update a blog post |
-
-# | DELETE | `/api/BloggingPlatform/{blogPostId}` | Delete a blog post |
-
-# | GET | `/api/BloggingPlatform/{blogPostId}` | Retrieve a blog post by ID |
-
-# | GET | `/api/BloggingPlatform/blogPosts` | Retrieve all blog posts or filter by search term |
-
+**POST** `/api/BloggingPlatform/blogPosts` | Create a blog post |
+**PUT** `/api/BloggingPlatform/{blogPostId}` | Update a blog post |
+**DELETE** `/api/BloggingPlatform/{blogPostId}` | Delete a blog post |
+**GET** `/api/BloggingPlatform/{blogPostId}` | Retrieve a blog post by ID |
+**GET** `/api/BloggingPlatform/blogPosts` | Retrieve all blog posts or filter by search term |
 
 ### Search Blog Posts
 
@@ -65,7 +56,7 @@ GET /api/BloggingPlatform/blogPosts?term=tech
 
 - A database supported by the application's data-access implementation
 
-# \### Setup
+### Setup
 
 1. Clone the repository:
 
@@ -82,12 +73,12 @@ cd BloggingPlatformAPI
 dotnet restore
 ```
 
-# 4\. Run the application:
+# 4. Run the application:
 ```bash
 dotnet run
 ```
 
-# 5\. Access Swagger UI:
+# 5. Access Swagger UI:
 ```
 texthttps://localhost:7019/swagger/index.html
 ```
@@ -99,4 +90,4 @@ texthttps://localhost:7019/swagger/index.html
 If you find any issues or have suggestions for improvement, feel free to open an issue or submit a pull request.
 
 ## License
-This project is licensed under the \[MIT License](./LICENSE).
+This project is licensed under the [MIT License](./LICENSE)
