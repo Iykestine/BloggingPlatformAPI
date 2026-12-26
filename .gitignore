@@ -16,3 +16,6 @@ appsettings.json
 
 # SQLite Database
 BloggingPlatformAPI/BloggingAppDb*
+
+# Local development settings
+BloggingPlatformAPI/Properties/launchSettings.json
