@@ -27,20 +27,20 @@ Built with ASP.NET Core Web API, the application follows a **Monolithic Architec
 
 ## API Endpoints
 
-**POST** `/api/BloggingPlatform/blogPosts` | Create a blog post |
-**PUT** `/api/BloggingPlatform/{blogPostId}` | Update a blog post |
-**DELETE** `/api/BloggingPlatform/{blogPostId}` | Delete a blog post |
-**GET** `/api/BloggingPlatform/{blogPostId}` | Retrieve a blog post by ID |
-**GET** `/api/BloggingPlatform/blogPosts` | Retrieve all blog posts or filter by search term |
+| HTTP Method | Endpoint | Description |
+|:---|:---|:---|
+| `POST` | `/api/BloggingPlatform/blogPosts` | Create a blog post |
+| `PUT` | `/api/BloggingPlatform/{blogPostId}` | Update a blog post |
+| `DELETE` | `/api/BloggingPlatform/{blogPostId}` | Delete a blog post |
+| `GET` | `/api/BloggingPlatform/{blogPostId}` | Retrieve a blog post by ID |
+| `GET` | `/api/BloggingPlatform/blogPosts` | Retrieve all blog posts or filter by search term |
 
 ### Search Blog Posts
-
-# The GET-all endpoint accepts an optional `term` query parameter.
+The GET-all endpoint accepts an optional `term` query parameter.
 - Omit the parameter to retrieve all blog posts.
 - Supply a search term to perform a case-insensitive wildcard (contains) search across the title, content, and category fields.
 - Search terms must not exceed 100 characters.
 - Returns an empty list if no matching posts are found.
-
 
 **Example:**
 
