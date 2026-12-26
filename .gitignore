@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+
+# .NET build files
+bin/
+obj/
+
+# User-specific files
+*.user
+
+# Local development settings
+appsettings.Development.json
+
+# Local secrets
+appsettings.json
+
+# SQLite Database
+BloggingPlatformAPI/BloggingAppDb*
